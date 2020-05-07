@@ -1,5 +1,21 @@
 _Najnowsze od góry_
 
+# 2020-05-06 (#5) ONLINE
+Notatkę sporządziła: Sylwia <br>
+Obecne 3 osoby
+
+## Cel spotkania
+•	Omówienie problemów i efektów pracy <br>
+•	Zaplanowanie dalszych kroków <br>
+
+Ze względu na to, że sporo osób stawia dopiero pierwsze kroki, zarówno w ML i jak samym programowaniu, nadal pojawia się sporo problemów w pracy z danymi. Dlatego postanowiliśmy przyjąć trochę inny sposób działania. Chcemy podzielić się pracą w ten sposób, żeby każdy przygotował coś na temat wykorzystywanych bibliotek. Będzie to dużo łatwiejsze, zwłaszcza dla osób początkujących, które mogą czuć się nieco przytłoczone. Oczywiście, dostępnej wiedzy jest mnóstwo, natomiast o wiele łatwiejsza jest ona do zrozumienia i przyswojenia, kiedy zostanie wytłumaczona na konkretnym przykładzie. Na ten moment wspomniany podział wygląda następująco:
+* Iwona – omówienie pierwszego kroku: podział funkcji na kmery i zaimplementowanie na nową kolumnę
+* Joanna – omówienie Word2Vec
+* Sylwia – omówienie fastText
+
+### Kwestie organizacyjne i zadanie domowe
+Najpierw postaramy się wrzucić przykładowe notebooki, żeby dać czas na zapoznanie się z nimi. Być może jeszcze w ostatnią środę miesiąca (27.05.2020) uda się zorganizować kolejne spotkanie, na którym omówimy wykorzystywane biblioteki.
+
 # 2020-04-08 (#4) ONLINE
 
 Notatkę sporządziła: Sylwia <br> Obecnych 11 osób
